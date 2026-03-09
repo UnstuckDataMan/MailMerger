@@ -1,0 +1,2 @@
+index() called
+read 45102 bytes
